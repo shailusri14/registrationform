@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+        }
+        .container {
+            width: 450px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 6px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        .gender {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        .gender input {
+            width: auto;
+        }
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+    <form>
+        <label>Student Name</label>
+        <input type="text" name="student_name" required>
+
+        <label>Roll Number</label>
+        <input type="text" name="roll_no" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" name="mobile" required>
+
+        <label>Gender</label>
+        <div class="gender">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+            <label><input type="radio" name="gender"> Other</label>
+        </div>
+
+        <label>Date of Birth</label>
+        <input type="date" name="dob">
+
+        <label>Course</label>
+        <select name="course">
+            <option>B.Sc</option>
+            <option>B.Com</option>
+            <option>B.A</option>
+            <option>B.Tech</option>
+            <option>M.Sc</option>
+        </select>
+
+        <label>Address</label>
+        <textarea rows="3"></textarea>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
+
